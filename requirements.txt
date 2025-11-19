@@ -1,0 +1,9 @@
+# UI and Terminal Formatting
+rich>=13.0.0
+
+# AI Risk Assessment (Apple Silicon Only)
+mlx-lm>=0.19.0
+huggingface_hub>=0.23.0
+
+# Optional: Low-level tokenizer management (usually installed by mlx-lm)
+tokenizers>=0.19.0
