@@ -1,9 +1,3 @@
-Here is a professional, high-quality `README.md` ready for GitHub. It highlights the advanced features we built, including the AI Risk Engine, Zombie Repair, and Zsh automation.
-
-You can copy the block below directly into your repository.
-
------
-
 # 🧠 SmartMover (AI-Enhanced)
 
 **The intelligent storage manager for macOS Developers & AI Engineers.**
